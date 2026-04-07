@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info:
+  title: Budget Tracer
+  description: Helping you to trace your money.
+  termsOfService: LPL
+  version: 1.0.0
+
+paths:
+  /hello:
+    get:
+      responses:
+        200:
+          description: Test endpoint.
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HelloDto"
+
+components:
+  schemas:
+    HelloDto:
+      type: object
+      properties:
+        message:
+          type: string
+          example: Hello World
